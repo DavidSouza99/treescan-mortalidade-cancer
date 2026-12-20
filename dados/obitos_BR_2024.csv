@@ -1,0 +1,144 @@
+Mortalidade - Brasil
+Obitos p/Residenc por Categoria CID-10 - Brasil
+Capitulo CID-10: II. Neoplasias (tumores)
+Periodo: 2024 (dados finais; extracao TabNet 16/11/2026)
+Fonte: MS/SVSA/CGIAE - SIM
+"Categoria CID-10";"Total"
+"C00 Neoplasia maligna do lábio";73
+"C01 Neoplasia maligna da base da língua";639
+"C02 Neoplasia maligna de outras partes e de partes não especificadas da língua";1550
+"C03 Neoplasia maligna da gengiva";44
+"C04 Neoplasia maligna do assoalho da boca";263
+"C05 Neoplasia maligna do palato";274
+"C06 Neoplasia maligna de outras partes e de partes não especificadas da boca";1237
+"C07 Neoplasia maligna da glândula parótida";364
+"C08 Neoplasia maligna de outras glândulas salivares maiores e as não especificadas";148
+"C09 Neoplasia maligna da amígdala";134
+"C10 Neoplasia maligna da orofaringe";2431
+"C11 Neoplasia maligna da nasofaringe";366
+"C12 Neoplasia maligna do seio piriforme";44
+"C13 Neoplasia maligna da hipofaringe";419
+"C14 Neoplasia maligna de outras localizações e de localizações mal definida, do lábio, cavidade oral";673
+"C15 Neoplasia maligna do esôfago";8677
+"C16 Neoplasia maligna do estômago";14917
+"C17 Neoplasia maligna do intestino delgado";1949
+"C18 Neoplasia maligna do cólon";16730
+"C19 Neoplasia maligna da junção retossigmóide";1986
+"C20 Neoplasia maligna do reto";6655
+"C21 Neoplasia maligna do ânus e do canal anal";809
+"C22 Neoplasia maligna do fígado e das vias biliares intra-hepáticas";11688
+"C23 Neoplasia maligna da vesícula biliar";1156
+"C24 Neoplasia maligna de outras partes, e de partes não especificadas das vias biliares";2948
+"C25 Neoplasia maligna do pâncreas";14379
+"C26 Neoplasia maligna de outros órgãos digestivos e de localizações mal definidas no aparelho digest";4368
+"C30 Neoplasia maligna da cavidade nasal e do ouvido médio";154
+"C31 Neoplasia maligna dos seios da face";236
+"C32 Neoplasia maligna da laringe";4701
+"C33 Neoplasia maligna da traquéia";92
+"C34 Neoplasia maligna dos brônquios e dos pulmões";32465
+"C37 Neoplasia maligna do timo";77
+"C38 Neoplasia maligna do coração, mediastino e pleura";942
+"C39 Neoplasia maligna de outras localizações e de localizações mal definidas do aparelho respiratóri";110
+"C40 Neoplasia maligna dos ossos e cartilagens articulares dos membros";199
+"C41 Neoplasia maligna dos ossos e das cartilagens articulares de outras localizações e de localizaçõ";1960
+"C43 Melanoma maligno da pele";2031
+"C44 Outras neoplasias malignas da pele";3987
+"C45 Mesotelioma";131
+"C46 Sarcoma de Kaposi";73
+"C47 Neoplasia maligna dos nervos periféricos e do sistema nervoso autônomo";70
+"C48 Neoplasia maligna dos tecidos moles do retroperitônio e do peritônio";1844
+"C49 Neoplasia maligna do tecido conjuntivo e de outros tecidos moles";1653
+"C50 Neoplasia maligna da mama";21129
+"C51 Neoplasia maligna da vulva";534
+"C52 Neoplasia maligna da vagina";163
+"C53 Neoplasia maligna do colo do útero";7493
+"C54 Neoplasia maligna do corpo do útero";2726
+"C55 Neoplasia maligna do útero, porção não especificada";1830
+"C56 Neoplasia maligna do ovário";4567
+"C57 Neoplasia maligna de outros órgãos genitais femininos e dos não especificados";247
+"C58 Neoplasia maligna da placenta";3
+"C60 Neoplasia maligna do pênis";557
+"C61 Neoplasia maligna da próstata";17826
+"C62 Neoplasia maligna dos testículos";527
+"C63 Neoplasia maligna de outros órgãos genitais masculinos e dos não especificados";34
+"C64 Neoplasia maligna do rim, exceto pelve renal";4579
+"C65 Neoplasia maligna da pelve renal";99
+"C66 Neoplasia maligna dos ureteres";107
+"C67 Neoplasia maligna da bexiga";5483
+"C68 Neoplasia maligna de outros órgãos urinários e dos não especificados";228
+"C69 Neoplasia maligna do olho e anexos";238
+"C70 Neoplasia maligna das meninges";184
+"C71 Neoplasia maligna do encéfalo";9089
+"C72 Neoplasia maligna da medula espinhal, dos nervos cranianos e de outras partes do sistema nervoso";1181
+"C73 Neoplasia maligna da glândula tireóide";1011
+"C74 Neoplasia maligna da glândula supra-renal [Glândula adrenal]";381
+"C75 Neoplasia maligna de outras glândulas endócrinas e de estruturas relacionadas";321
+"C76 Neoplasia maligna de outras localizações e de localizações mal definidas";5188
+"@C77 Neoplasia maligna secundária e não especificada de linfonodos";171
+"C78 Neoplasia maligna secundária dos órgãos respiratórios e digestivos";2318
+"C79 Neoplasia maligna secundária de outras localizações";1497
+"C80 Neoplasia maligna, sem especificação de localização";6019
+"@C81 Linfoma de Hodgkin";601
+"@C82 Linfoma folicular";218
+"@C83 Linfoma não folicular não Hodgkin";880
+"@C84 Linfomas de celulas T/NK maduras";377
+"@C85 Outros tipos e não especificados de linfoma não - Hodgkin";3310
+"&C86 Outros tipos especificados de linfomas de células T/NK";1
+"@C88 Outro linfoma de células B [ Doenças imunoproliferativas malignas ]";66
+"@C90 Mieloma múltiplo e neoplasias malignas de células plasmáticas";4120
+"C91 Leucemia linfóide";2181
+"C92 Leucemia mielóide";4062
+"C93 Leucemia monocítica";71
+"C94 Outras leucemias de células de tipo especificado";171
+"C95 Leucemia de tipo celular não especificado";1332
+"C96 Outras neoplasias malignas e as não especificadas dos tecidos linfático, hematopoético e tecidos";261
+"C97 Neoplasias malignas de localizações múltiplas independentes (primárias)";57
+"D00 Carcinoma in situ da cavidade oral, do esôfago e do estômago";21
+"D01 Carcinoma in situ de outros órgãos digestivos";16
+"D02 Carcinoma in situ do ouvido médio e do aparelho respiratório";13
+"D03 Melanoma in situ";10
+"D04 Carcinoma in situ da pele";25
+"D05 Carcinoma in situ da mama";27
+"D06 Carcinoma in situ do colo do útero (cérvix)";13
+"D07 Carcinoma in situ de outros órgãos genitais e dos não especificados";13
+"D09 Carcinoma in situ de outras localizações e das não especificadas";18
+"D10 Neoplasia benigna da boca e da faringe";13
+"D11 Neoplasia benigna de glândulas salivares maiores";4
+"D12 Neoplasia benigna do cólon, reto, canal anal e ânus";29
+"D13 Neoplasia benigna de outras partes e de partes mal definidas do aparelho digestivo";37
+"D14 Neoplasia benigna do ouvido médio e do aparelho respiratório";15
+"D15 Neoplasia benigna de outros órgãos intratorácicos e dos não especificados";24
+"D16 Neoplasia benigna de osso e de cartilagem articular";10
+"D17 Neoplasia lipomatosa benigna";6
+"D18 Hemangioma e linfangioma de qualquer localização";61
+"D19 Neoplasia benigna de tecido mesotelial";5
+"D20 Neoplasia benigna de tecido mole do retroperitônio e do peritônio";3
+"D21 Outras neoplasias benignas do tecido conjuntivo e de outros tecidos moles";27
+"D22 Nevos melanocíticos";1
+"D23 Outras neoplasias benignas da pele";10
+"D24 Neoplasia benigna da mama";2
+"D25 Leiomioma do útero";122
+"D26 Outras neoplasias benignas do útero";8
+"D27 Neoplasia benigna do ovário";6
+"D28 Neoplasia benigna de outros órgãos genitais femininos e de órgãos não especificados";3
+"D29 Neoplasia benigna dos órgãos genitais masculinos";40
+"D30 Neoplasia benigna dos órgãos urinários";4
+"D31 Neoplasia benigna do olho e anexos";2
+"D32 Neoplasia benigna das meninges";390
+"D33 Neoplasia benigna do encéfalo e de outras partes do sistema nervoso central";70
+"D34 Neoplasia benigna da glândula tireóide";8
+"D35 Neoplasia benigna de outras glândulas endócrinas e das não especificadas";121
+"D36 Neoplasia benigna de outras localizações e de localizações não especificadas";27
+"D37 Neoplasia de comportamento incerto ou desconhecido da cavidade oral e dos órgãos digestivos";490
+"D38 Neoplasia de comportamento incerto ou desconhecido do ouvido médio e dos órgãos respiratórios e";484
+"D39 Neoplasia de comportamento incerto ou desconhecido dos órgãos genitais femininos";88
+"D40 Neoplasia de comportamento incerto ou desconhecido dos órgãos genitais masculinos";64
+"D41 Neoplasia de comportamento incerto ou desconhecido dos órgãos urinários";107
+"D42 Neoplasia de comportamento incerto ou desconhecido das meninges";28
+"D43 Neoplasia de comportamento incerto ou desconhecido do encéfalo e do sistema nervoso central";718
+"D44 Neoplasia de comportamento incerto ou desconhecido das glândulas endócrinas";92
+"D45 Policitemia vera";68
+"D46 Síndromes mielodisplásicas";1183
+"D47 Outras neoplasias de comportamento incerto ou desconhecido dos tecidos linfático, hematopoético";579
+"D48 Neoplasia de comportamento incerto ou desconhecido de outras localizações e de localizações não";656
+"Total";264845
